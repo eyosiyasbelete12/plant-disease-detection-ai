@@ -62,9 +62,4 @@ The fine-tuned model achieved:
 - Matplotlib
 - Google Colab (GPU training)
 
- How to Run
-
-Clone this repository:
-
-```bash
-git clone https://github.com/yourusername/plant-disease-detection-ai.git
+ 
