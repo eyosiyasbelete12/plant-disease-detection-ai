@@ -4,19 +4,19 @@
 
 This project presents an AI-based plant disease detection system that uses deep learning and computer vision to classify plant diseases from leaf images. The model is designed to assist in early disease identification, which can support precision agriculture and improve crop management.
 
-The system uses **EfficientNetB0 transfer learning** with fine-tuning to recognize different plant health conditions from the PlantVillage dataset. The complete pipeline includes data preprocessing, augmentation, model training, fine-tuning, and evaluation.
+The system uses EfficientNetB0 transfer learning with fine-tuning to recognize different plant health conditions from the PlantVillage dataset. The complete pipeline includes data preprocessing, augmentation, model training, fine-tuning, and evaluation.
 
  Model Architecture
 
-- **Deep Learning Framework:** TensorFlow / Keras
-- **Architecture:** EfficientNetB0
-- **Learning Approach:** Transfer Learning + Fine-tuning
-- **Input Image Size:** 224 × 224 pixels
-- **Classification Type:** Multi-class image classification
+- **Deep Learning Framework: TensorFlow / Keras
+- **Architecture: EfficientNetB0
+- **Learning Approach: Transfer Learning + Fine-tuning
+- **Input Image Size: 224 × 224 pixels
+- **Classification Type: Multi-class image classification
 
  Dataset
 
-The model was trained using the **PlantVillage dataset**, containing images of healthy and diseased plant leaves.
+The model was trained using the PlantVillage dataset, containing images of healthy and diseased plant leaves.
 
 The project classifies 12 different classes, including:
 
